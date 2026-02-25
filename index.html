@@ -1,0 +1,71 @@
+<html>
+<head>
+	<style>
+	button{
+		background-color:pink;
+		color:white;
+		style:bold;
+		border: 5px solid blue;
+		border-radius: 10px;
+		padding:20px;
+	}
+	.button1{
+		background-color:blue;
+		color:black;
+		style:bold;
+		border: 5px solid green;
+		border-radius: 10px;
+		padding:20px;
+	}
+	.button2{
+		background-color:green;
+		color:black;
+		style:bold;
+		border: 5px solid yellow;
+		border-radius: 10px;
+		padding:20px;
+	}
+	.button3{
+		background-color:yellow;
+		color:black;
+		style:bold;
+		border: 5px solid white;
+		border-radius: 10px;
+		padding:20px;
+	}
+		button:hover{
+		background-color:gray;
+	}
+	</style>
+</head>
+
+<body>
+	<p>Simple Calculator</p>
+	<button onclick="add()">Addition</button>
+	<button onclick="subtract()" class="button1">Subtraction</button>
+	<button onclick="multiply()" class="button2">Multiplication</button>
+	<button onclick="divide()" class="button3"> Division</button>	
+	<script>
+		function add(){
+			let a=10;
+			let b=5;
+			document.write(a+b);
+		};
+		function subtract(){
+			let a=10;
+			let b=5;
+			console.log(a-b);
+		};
+		function multiply(){
+			let a=10;
+			let b=5;
+			alert(a*b);
+		};
+		function divide(){
+			let a=10;
+			let b=5;
+			alert(a/b);
+		};
+	</script>
+</body>
+</html>
